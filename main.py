@@ -115,8 +115,8 @@ async def index_content():
         # Mapping: https://your-docusaurus-site.example.com -> http://localhost:3001
         # And ensure we hit the index.html for directories
         target_url = url
-        if "your-docusaurus-site.example.com" in target_url:
-            target_url = target_url.replace("https://your-docusaurus-site.example.com", "http://localhost:3001")
+        if settings.INDEXING_BASE_URL in target_url:
+            target_url = target_url.replace(settings.SITEMAP_URL, settings.INDEXING_BASE_URL)
             
             # Handle directory paths (no extension) by appending /index.html
             if not target_url.endswith(".html") and not target_url.endswith(".xml") and not target_url.endswith("/"):

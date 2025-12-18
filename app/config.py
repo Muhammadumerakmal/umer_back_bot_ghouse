@@ -26,6 +26,7 @@ class Settings(BaseSettings):
     
     # Application
     SITEMAP_URL: str = "https://umer-g.vercel.app/sitemap.xml"
+    INDEXING_BASE_URL: str = "http://localhost:3001"
     EMBED_MODEL: str = "embed-english-v3.0"
     VECTOR_DIMENSION: int = 1024
     
